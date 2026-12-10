@@ -31,3 +31,5 @@ Incident response planning, NIST framework application, policy writing, playbook
 
 ## Files in this repo
 - `capybara-unlimited-ir-plan.pdf` — Full incident response plan
+
+> **Note:** All credentials, IPs, and keys in these files come from a simulated TripleTen training lab. None are real. Completed 2025, published 2026.
